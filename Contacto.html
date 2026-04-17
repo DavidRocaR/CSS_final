@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto y Matrícula — IES Valle Verde</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contacto — IES Valle Verde">
+  <meta property="og:description" content="Contacta con el IES Valle Verde o solicita información sobre la matrícula.">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta property="og:url" content="https://www.iesvallverde.es/contacto.html">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23166534'/><text y='.9em' font-size='70' x='12'>🌿</text></svg>">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🌿</span>
+        <div class="logo-text">
+          <span class="logo-title">IES Valle Verde</span>
+          <span class="logo-sub">Instituto de Educación Secundaria</span>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="estudios.html">Oferta Educativa</a></li>
+          <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero page-hero--contacto">
+      <div class="page-hero-content">
+        <h1>Contacto y Matrícula</h1>
+        <p>Estamos aquí para ayudarte. Rellena el formulario y nos pondremos en contacto contigo.</p>
+      </div>
+    </section>
+
+    <div class="content-wrapper content-wrapper--contacto">
+
+      <!-- FORMULARIO -->
+      <section class="form-section" aria-label="Formulario de contacto y matrícula">
+        <form action="https://formspree.io/f/ficticio" method="POST" class="matricula-form" novalidate>
+
+          <!-- FIELDSET 1: Datos Personales -->
+          <fieldset>
+            <legend>📋 Datos Personales</legend>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Juan" required autocomplete="given-name">
+              </div>
+              <div class="form-group">
+                <label for="apellidos">Apellidos *</label>
+                <input type="text" id="apellidos" name="apellidos" placeholder="García López" required autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" placeholder="juan@example.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="600 123 456" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fechaNacimiento">Fecha de nacimiento *</label>
+                <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+              </div>
+              <div class="form-group">
+                <label for="dni">DNI / NIE</label>
+                <input type="text" id="dni" name="dni" placeholder="12345678A">
+              </div>
+            </div>
+
+          </fieldset>
+
+          <!-- FIELDSET 2: Información Académica -->
+          <fieldset>
+            <legend>🎓 Información Académica</legend>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="curso">Curso al que desea matricularse *</label>
+                <select id="curso" name="curso" required>
+                  <option value="" disabled selected>Selecciona un curso...</option>
+                  <optgroup label="ESO">
+                    <option value="1eso">1º ESO</option>
+                    <option value="2eso">2º ESO</option>
+                    <option value="3eso">3º ESO</option>
+                    <option value="4eso">4º ESO</option>
+                  </optgroup>
+                  <optgroup label="Bachillerato">
+                    <option value="1bach-cien">1º Bachillerato Ciencias</option>
+                    <option value="1bach-hum">1º Bachillerato Humanidades</option>
+                    <option value="2bach-cien">2º Bachillerato Ciencias</option>
+                    <option value="2bach-hum">2º Bachillerato Humanidades</option>
+                  </optgroup>
+                  <optgroup label="Ciclos Formativos FP">
+                    <option value="dam1">1º DAM — Desarrollo de Aplicaciones Multiplataforma</option>
+                    <option value="dam2">2º DAM — Desarrollo de Aplicaciones Multiplataforma</option>
+                    <option value="daw1">1º DAW — Desarrollo de Aplicaciones Web</option>
+                    <option value="daw2">2º DAW — Desarrollo de Aplicaciones Web</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="modalidad">Modalidad</label>
+                <select id="modalidad" name="modalidad">
+                  <option value="presencial">Presencial</option>
+                  <option value="semipresencial">Semipresencial</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="centroAnterior">Centro educativo anterior</label>
+              <input type="text" id="centroAnterior" name="centroAnterior" placeholder="Nombre del colegio o instituto anterior">
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje o consulta adicional</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu consulta..."></textarea>
+            </div>
+
+          </fieldset>
+
+          <!-- FIELDSET 3: Confirmación -->
+          <fieldset>
+            <legend>✅ Confirmación</legend>
+
+            <div class="form-group form-group--check">
+              <input type="checkbox" id="privacidad" name="privacidad" required>
+              <label for="privacidad">He leído y acepto la <a href="#" class="link">Política de Privacidad</a> del IES Valle Verde. *</label>
+            </div>
+
+            <div class="form-group form-group--check">
+              <input type="checkbox" id="newsletter" name="newsletter">
+              <label for="newsletter">Deseo recibir información sobre actividades y eventos del centro.</label>
+            </div>
+
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="reset" class="btn-secondary">Limpiar</button>
+            <button type="submit" class="btn-primary">Enviar solicitud →</button>
+          </div>
+
+        </form>
+      </section>
+
+      <!-- INFO LATERAL -->
+      <aside class="contacto-info" aria-label="Información de contacto del centro">
+        <div class="info-card">
+          <h3>📍 Cómo llegar</h3>
+          <p><strong>Dirección:</strong><br>C/ Los Pinos, 12<br>46001 Valencia</p>
+          <p><strong>Autobús:</strong> Líneas 12, 35 y 41<br>Parada: "Los Pinos - IES"</p>
+          <p><strong>Metro:</strong> Línea 5, estación Alameda (10 min. a pie)</p>
+        </div>
+        <div class="info-card">
+          <h3>🕘 Horario de Secretaría</h3>
+          <ul class="horario-secretaria">
+            <li><span>Lunes – Viernes</span> 9:00 – 14:00</li>
+            <li><span>Martes y Jueves</span> 16:00 – 18:00</li>
+            <li><span>Sábados</span> Cerrado</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>📞 Teléfonos</h3>
+          <p>Secretaría: <strong>963 45 67 89</strong></p>
+          <p>Dirección: <strong>963 45 67 90</strong></p>
+          <p>Orientación: <strong>963 45 67 91</strong></p>
+          <p>✉️ <strong>info@iesvallverde.es</strong></p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <span class="logo-icon">🌿</span>
+        <strong>IES Valle Verde</strong>
+        <p>C/ Los Pinos, 12<br>46001 Valencia</p>
+      </div>
+      <div class="footer-col">
+        <strong>Navegación</strong>
+        <nav aria-label="Navegación del pie de página">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="estudios.html">Oferta Educativa</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <strong>Contacto</strong>
+        <p>📱 963 45 67 89</p>
+        <p>✉️ info@iesvallverde.es</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 IES Valle Verde — Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto y Matrícula — IES Valle Verde</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contacto — IES Valle Verde">
+  <meta property="og:description" content="Contacta con el IES Valle Verde o solicita información sobre la matrícula.">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta property="og:url" content="https://www.iesvallverde.es/contacto.html">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23166534'/><text y='.9em' font-size='70' x='12'>🌿</text></svg>">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🌿</span>
+        <div class="logo-text">
+          <span class="logo-title">IES Valle Verde</span>
+          <span class="logo-sub">Instituto de Educación Secundaria</span>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="estudios.html">Oferta Educativa</a></li>
+          <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero page-hero--contacto">
+      <div class="page-hero-content">
+        <h1>Contacto y Matrícula</h1>
+        <p>Estamos aquí para ayudarte. Rellena el formulario y nos pondremos en contacto contigo.</p>
+      </div>
+    </section>
+
+    <div class="content-wrapper content-wrapper--contacto">
+
+      <!-- FORMULARIO -->
+      <section class="form-section" aria-label="Formulario de contacto y matrícula">
+        <form action="https://formspree.io/f/ficticio" method="POST" class="matricula-form" novalidate>
+
+          <!-- FIELDSET 1: Datos Personales -->
+          <fieldset>
+            <legend>📋 Datos Personales</legend>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Juan" required autocomplete="given-name">
+              </div>
+              <div class="form-group">
+                <label for="apellidos">Apellidos *</label>
+                <input type="text" id="apellidos" name="apellidos" placeholder="García López" required autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" placeholder="juan@example.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="600 123 456" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fechaNacimiento">Fecha de nacimiento *</label>
+                <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+              </div>
+              <div class="form-group">
+                <label for="dni">DNI / NIE</label>
+                <input type="text" id="dni" name="dni" placeholder="12345678A">
+              </div>
+            </div>
+
+          </fieldset>
+
+          <!-- FIELDSET 2: Información Académica -->
+          <fieldset>
+            <legend>🎓 Información Académica</legend>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="curso">Curso al que desea matricularse *</label>
+                <select id="curso" name="curso" required>
+                  <option value="" disabled selected>Selecciona un curso...</option>
+                  <optgroup label="ESO">
+                    <option value="1eso">1º ESO</option>
+                    <option value="2eso">2º ESO</option>
+                    <option value="3eso">3º ESO</option>
+                    <option value="4eso">4º ESO</option>
+                  </optgroup>
+                  <optgroup label="Bachillerato">
+                    <option value="1bach-cien">1º Bachillerato Ciencias</option>
+                    <option value="1bach-hum">1º Bachillerato Humanidades</option>
+                    <option value="2bach-cien">2º Bachillerato Ciencias</option>
+                    <option value="2bach-hum">2º Bachillerato Humanidades</option>
+                  </optgroup>
+                  <optgroup label="Ciclos Formativos FP">
+                    <option value="dam1">1º DAM — Desarrollo de Aplicaciones Multiplataforma</option>
+                    <option value="dam2">2º DAM — Desarrollo de Aplicaciones Multiplataforma</option>
+                    <option value="daw1">1º DAW — Desarrollo de Aplicaciones Web</option>
+                    <option value="daw2">2º DAW — Desarrollo de Aplicaciones Web</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="modalidad">Modalidad</label>
+                <select id="modalidad" name="modalidad">
+                  <option value="presencial">Presencial</option>
+                  <option value="semipresencial">Semipresencial</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="centroAnterior">Centro educativo anterior</label>
+              <input type="text" id="centroAnterior" name="centroAnterior" placeholder="Nombre del colegio o instituto anterior">
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje o consulta adicional</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu consulta..."></textarea>
+            </div>
+
+          </fieldset>
+
+          <!-- FIELDSET 3: Confirmación -->
+          <fieldset>
+            <legend>✅ Confirmación</legend>
+
+            <div class="form-group form-group--check">
+              <input type="checkbox" id="privacidad" name="privacidad" required>
+              <label for="privacidad">He leído y acepto la <a href="#" class="link">Política de Privacidad</a> del IES Valle Verde. *</label>
+            </div>
+
+            <div class="form-group form-group--check">
+              <input type="checkbox" id="newsletter" name="newsletter">
+              <label for="newsletter">Deseo recibir información sobre actividades y eventos del centro.</label>
+            </div>
+
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="reset" class="btn-secondary">Limpiar</button>
+            <button type="submit" class="btn-primary">Enviar solicitud →</button>
+          </div>
+
+        </form>
+      </section>
+
+      <!-- INFO LATERAL -->
+      <aside class="contacto-info" aria-label="Información de contacto del centro">
+        <div class="info-card">
+          <h3>📍 Cómo llegar</h3>
+          <p><strong>Dirección:</strong><br>C/ Los Pinos, 12<br>46001 Valencia</p>
+          <p><strong>Autobús:</strong> Líneas 12, 35 y 41<br>Parada: "Los Pinos - IES"</p>
+          <p><strong>Metro:</strong> Línea 5, estación Alameda (10 min. a pie)</p>
+        </div>
+        <div class="info-card">
+          <h3>🕘 Horario de Secretaría</h3>
+          <ul class="horario-secretaria">
+            <li><span>Lunes – Viernes</span> 9:00 – 14:00</li>
+            <li><span>Martes y Jueves</span> 16:00 – 18:00</li>
+            <li><span>Sábados</span> Cerrado</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>📞 Teléfonos</h3>
+          <p>Secretaría: <strong>963 45 67 89</strong></p>
+          <p>Dirección: <strong>963 45 67 90</strong></p>
+          <p>Orientación: <strong>963 45 67 91</strong></p>
+          <p>✉️ <strong>info@iesvallverde.es</strong></p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <span class="logo-icon">🌿</span>
+        <strong>IES Valle Verde</strong>
+        <p>C/ Los Pinos, 12<br>46001 Valencia</p>
+      </div>
+      <div class="footer-col">
+        <strong>Navegación</strong>
+        <nav aria-label="Navegación del pie de página">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="estudios.html">Oferta Educativa</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <strong>Contacto</strong>
+        <p>📱 963 45 67 89</p>
+        <p>✉️ info@iesvallverde.es</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 IES Valle Verde — Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
